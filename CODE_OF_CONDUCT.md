@@ -22,7 +22,7 @@ Abraxas retains all intellectual property and relates rights to the source code 
 
 Everyone accessing all or parts of the Program or participating in the public security test or the Bug Bounty Program agrees to be bound by the provisions of this Code of Conduct and the [Bug Bounty and Code Disclosure Policy](./SECURITY.md#Bug-Bounty-and-Code-Disclosure-Policy).
 
-Abraxas runs the Bug Bounty Program with support from Bug Bounty Switzerland AG. The decisions in the Bug Bounty Program are made by Abraxas solely.
+Abraxas runs the Bug Bounty Program with support from SignalFisher AG. The decisions in the Bug Bounty Program are made by Abraxas solely.
 
 ## What you can expect from us
 
@@ -44,7 +44,7 @@ No registration is required for accessing the system and its source code, once d
 - get accounts for the system
 - be eligible to get rewards for valid vulnerabilities
 
-You may register for the Bug Bounty Program on the [Bug Bounty Switzerland Platform](https://www.bugbounty.ch/abraxas).
+You may register for the Bug Bounty Program on the [SignalFisher Platform](https://signalfisher.com/de/projects/abraxas-program).
 
 ## Scope
 
@@ -54,10 +54,10 @@ The content of the scope is defined in the [Bug Bounty and Code Disclosure Polic
 
 Findings need to be reported through one of the following channels:
 
-- Bug Bounty Program on the [Bug Bounty Switzerland Platform](https://app.bugbounty.ch/hacker/engagement/details/f7d48517-4ec6-4d91-bc94-5337c30cf5bc/basic-data)
+- Bug Bounty Program on the [SignalFisher Platform](https://signalfisher.com/de/projects/abraxas-program)
 - Issue / security advisory to the Abraxas Product Security Incident Response Team: psirt-voting@abraxas.ch
 
-    Please ensure to report only findings having an impact on security of the product `VOTING Stimmunterlagen Offline` (see chapter "Scope"). Your report must contain a clear proof of concept that demonstrates the scenario.
+    Please ensure to report only findings having an impact on security of the product `VOTING Stimmunterlagen Offline` (see chapter "Scope"). Your report must include a clear proof of concept (PoC) with a demonstrable exploit that validates the described scenario and its security impact. Findings which have no impact on security or which are purely theoretical are not eligible.
 
 Your submission must contain the following details:
 
@@ -72,6 +72,8 @@ Your submission must contain the following details:
   - Technical studies on the matter
   - Conference papers
   - Any other information that might help us understand the issue
+
+**Important:** The use of automated tools in security research, including AI/LLM-assisted tools, is endorsed, provided that all activities comply with the Program Rules. All reported vulnerabilities, regardless of the tools or methods used to identify them, must be independently verified in the designated test environment and supported by reproducible technical evidence. Mass submissions of unverified or substantially similar findings are not acceptable and do not align with our expectations of responsible security research.
 
 ## Submission Guidelines for non-security related topics
 
@@ -118,7 +120,9 @@ You are not allowed to use any part of the Program, or any information gained fr
 
 Abraxas values a constructive and fair collaboration with the participants. When acting in accordance with this Code of Conduct, the [Bug Bounty and Code Disclosure Policy](./SECURITY.md#Bug-Bounty-and-Code-Disclosure-Policy) and in compliance with the applicable laws, Abraxas waives claims against the participants.
 
-Any non-compliance with this Code of Conduct, the [Bug Bounty and Code Disclosure Policy](./SECURITY.md#Bug-Bounty-and-Code-Disclosure-Policy), and the applicable laws may result in exclusion from the Program. For minor breaches, a warning may be issued. For severe breaches, Abraxas reserves all rights provided by applicable laws.
+Any non-compliance with this Code of Conduct, the [Bug Bounty Policy](./SECURITY.md#bug-bounty-policy), or applicable laws may result in enforcement actions proportionate to the severity and circumstances of the violation. Such actions may include, but are not limited to, warnings, rejection of submissions, temporary suspension, or permanent exclusion from the Bug Bounty Program.
+
+For severe breaches, Abraxas reserves all rights provided by applicable laws.
 
 ## Applicable Law and Jurisdiction
 
